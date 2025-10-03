@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | Lindorm Transport</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BoxIcons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <div class="header-container">
+          <div class="logo">
+            <a href="index.html">
+              <img src="img/lindorm-transport.png" alt="Lindorm Transport" />
+            </a>
+          </div>
+
+          <div class="mobile-toggle">
+            <i class="bx bx-menu"></i>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">Tentang Kami</a></li>
+            <li><a href="booking.html" class="active">Booking</a></li>
+            <li><a href="contact-us.html">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <div class="container">
+        <div class="breadcrumb-content">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="booking.html">Booking</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Booking Lindorm Transport</h1>
+        <p>
+          Pesan layanan transportasi kami dengan mudah dan cepat. Isi form
+          berikut untuk melakukan pemesanan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+      <div class="container">
+        <div class="booking-container">
+          <div class="booking-steps">
+            <h2 class="step-title">Ketentuan Booking Non-Paket</h2>
+
+            <div class="step">
+              <div class="step-number">1</div>
+              <p>Kapasitas maksimal: 4 orang.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">2</div>
+              <p>Isi data diri penumpang.</p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">3</div>
+              <p>
+                Cantumkan lokasi jemput/pengantaran (rumah, kos, hotel, atau
+                gedung).
+              </p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">4</div>
+              <p>
+                Lokasi dapat ditulis dengan alamat lengkap dan boleh disertai
+                link Google Maps (jika ada).
+              </p>
+            </div>
+          </div>
+          <div class="booking-form-container">
+            <h2 class="form-title">Form Pemesanan Non-Paket</h2>
+
+            <form id="bookingForm">
+              <div class="form-group">
+                <label class="form-label">Nama Penumpang <span>*</span></label>
+                <input type="text" class="form-control" name="nama" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Nomor WhatsApp <span>*</span></label>
+                <input
+                  type="text"
+                  class="form-control"
+                  name="whatsapp"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label"
+                  >Jumlah Penumpang <span>*</span></label
+                >
+                <select class="form-control" name="jumlah_penumpang" required>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label"
+                  >Lokasi Penjemputan (Hotel, Rumah, Gedung, Bandara YIA dll)
+                  <span>*</span></label
+                >
+                <textarea
+                  name="lokasi_jemput"
+                  class="form-control"
+                  required
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label"
+                  >Lokasi Tujuan (Hotel, Rumah, Gedung, Bandara YIA dll)
+                  <span>*</span></label
+                >
+                <textarea
+                  name="lokasi_tujuan"
+                  class="form-control"
+                  required
+                ></textarea>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Tanggal <span>*</span></label>
+                <input
+                  type="date"
+                  class="form-control"
+                  name="tanggal"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Waktu <span>*</span></label>
+                <input type="time" class="form-control" name="waktu" required />
+              </div>
+
+              <button type="submit" class="btn-book">Booking Sekarang</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <img
+              src="img/lindorm-transport.png"
+              alt="Lindorm Transport"
+              style="height: 40px; margin-bottom: 20px"
+            />
+            <p>Perjalanan tepat waktu dengan layanan aman dan nyaman.</p>
+            <div class="social-links">
+              <a href="https://www.instagram.com/lindorm.transport/"
+                ><i class="bx bxl-instagram"></i
+              ></a>
+              <a href="https://wa.me/6288215305656"
+                ><i class="bx bxl-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Link Cepat</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">Tentang Kami</a></li>
+              <li><a href="booking.html">Booking</a></li>
+              <li><a href="contact-us.html">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Kontak Kami</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="bx bx-map"></i> Jl. Seturan I No. 272, Caturtunggal,
+                Depok, Sleman.
+              </li>
+              <li>
+                <a href="https://wa.me/6288215305656"
+                  ><i class="bx bx-phone"></i> 088215305656</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 Lindorm Transport. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+      <a
+        href="https://wa.me/6288215305656?text=Assalamu'alaikum%20Warahmatullahi%20Wabarakatuh%20%F0%9F%99%8F%0A%0ASaya%20ingin%20bertanya%20/%20konsultasi%20tentang%20layanan%20transportasi%20antar%20jemput.%20Bisa%20dibantu%20%3F"
+        target="_blank"
+        class="whatsapp-link"
+      >
+        <i class="bx bxl-whatsapp"></i>
+      </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.getElementById("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      document
+        .querySelector(".mobile-toggle")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.toggle("active");
+        });
+
+      // Close mobile menu when clicking on links
+      document.querySelectorAll(".nav-menu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.remove("active");
+        });
+      });
+
+      // Function untuk mengirim data form ke WhatsApp
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Validasi form
+          const inputs = this.querySelectorAll(
+            "input[required], select[required], textarea[required]"
+          );
+          let isValid = true;
+
+          inputs.forEach((input) => {
+            if (!input.value.trim()) {
+              isValid = false;
+              input.style.borderColor = "red";
+            } else {
+              input.style.borderColor = "";
+            }
+          });
+
+          if (!isValid) {
+            alert("Harap isi semua field yang wajib diisi!");
+            return;
+          }
+
+          // Ambil nilai dari form
+          const formData = new FormData(this);
+          const nama = formData.get("nama");
+          const whatsapp = formData.get("whatsapp");
+          const jumlahPenumpang = formData.get("jumlah_penumpang");
+          const lokasiJemput = formData.get("lokasi_jemput");
+          const lokasiTujuan = formData.get("lokasi_tujuan");
+          const tanggal = formData.get("tanggal");
+          const waktu = formData.get("waktu");
+
+          // Format tanggal untuk tampilan yang lebih baik
+          const formattedDate = new Date(tanggal).toLocaleDateString("id-ID", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+          });
+
+          // Format waktu
+          const formattedTime = waktu.substring(0, 5);
+
+          // Format pesan WhatsApp yang lebih rapi
+          const message = `*Assalamu'alaikum, Lindorm Transport 🙏*\n\n
+Saya ingin melakukan pemesanan transportasi dengan detail sebagai berikut:\n\n
+*Nama Penumpang:* ${nama}
+*Nomor WhatsApp:* ${whatsapp}
+*Jumlah Penumpang:* ${jumlahPenumpang}
+*Lokasi Penjemputan:* ${lokasiJemput}
+*Lokasi Tujuan:* ${lokasiTujuan}
+*Tanggal:* ${formattedDate}
+*Waktu:* ${formattedTime}\n\n
+Terima kasih.`;
+
+          // Encode pesan untuk URL
+          const encodedMessage = encodeURIComponent(message);
+
+          // Nomor WhatsApp Lindorm Transport (gunakan nomor yang sama dengan footer)
+          const phoneNumber = "6288215305656"; // Format: kode negara + nomor tanpa tanda +
+
+          // Redirect ke WhatsApp
+          window.open(
+            `https://wa.me/${phoneNumber}?text=${encodedMessage}`,
+            "_blank"
+          );
+
+          // Reset form setelah pengiriman
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
